@@ -1,0 +1,20 @@
+{
+  "name": "stackonboard",
+  "version": "1.0.0",
+  "description": "Find developer services with free plans, see if a card is needed, and test code against API mocks before signing up.",
+  "author": {
+    "name": "StackOnboard",
+    "email": "stackonboard.dev@gmail.com"
+  },
+  "homepage": "https://stackonboard.com",
+  "license": "MIT",
+  "keywords": [
+    "api",
+    "mock",
+    "testing",
+    "free-tier",
+    "developer-tools",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
