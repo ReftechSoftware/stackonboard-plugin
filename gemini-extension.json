@@ -4,7 +4,8 @@
   "description": "Find developer services with free plans, see if a card is needed, and test code against API mocks before signing up.",
   "mcpServers": {
     "stackonboard": {
-      "httpUrl": "https://stackonboard.com/mcp"
+      "type": "http",
+      "url": "https://stackonboard.com/mcp"
     }
   }
 }

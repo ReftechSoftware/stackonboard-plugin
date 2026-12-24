@@ -16,7 +16,7 @@ The MCP server is `https://stackonboard.com/mcp` (Streamable HTTP, no sign-in).
 
 - **Claude Code:** `claude mcp add --transport http stackonboard https://stackonboard.com/mcp`
 - **Codex:** `codex mcp add stackonboard --url https://stackonboard.com/mcp`
-- **Gemini CLI:** `gemini mcp add --transport http stackonboard https://stackonboard.com/mcp`
+- **Gemini CLI:** `gemini extensions install https://github.com/ReftechSoftware/stackonboard-plugin`
 - **Cursor and others:** add the server from [mcp.json](mcp.json) to your MCP settings.
 
 ## Tools
